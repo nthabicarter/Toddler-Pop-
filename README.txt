@@ -1,0 +1,2 @@
+Little Pop Explorers V9 — offline PWA
+Upload index.html, sw.js, manifest.webmanifest and both PNG icons to the root of your GitHub Pages repository. Enable Pages from main / root. Open the published HTTPS link online and wait for Ready for offline play. Install via browser Add to Home Screen / Install app where supported. Close the app, enable airplane mode, reopen from home screen and test all games and voice. Browser storage clearing or eviction may require online setup again. Future releases must increment CACHE in sw.js. V8 gameplay and embedded assets unchanged.
